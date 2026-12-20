@@ -6,7 +6,9 @@
 
 ## استخدم البرنامج
 
-الرابط المباشر: https://i-eslam-hamza.github.io/Teacher_Gradebook/ ([افتح البرنامج](https://i-eslam-hamza.github.io/Teacher_Gradebook/))
+الرابط المباشر:
+
+([افتح البرنامج](https://i-eslam-hamza.github.io/Teacher_Gradebook/))
 
 بيفتح البرنامج مباشرة في المتصفح، من غير ما تعمل حساب أو موقع على GitHub.
 
