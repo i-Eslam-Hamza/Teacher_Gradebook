@@ -2,7 +2,7 @@
    بيحفظ ملفات التطبيق (index.html + manifest + الأيقونات) على الجهاز
    عشان البرنامج يفتح من غير إنترنت. لو حدّثت ملفات التطبيق بعدين،
    غيّر الرقم في CACHE_NAME (v1 => v2) عشان النسخة الجديدة تتنزّل. */
-const CACHE_NAME = 'hqibat-darajat-v1';
+const CACHE_NAME = 'hqibat-darajat-v2';
 
 const SHELL_FILES = [
   './',
